@@ -7,7 +7,7 @@ export const portfolio = {
   location: "Digos City, Davao Del Sur",
 
   about: [
-    "I I'm Shawn, a BS Information Technology graduate from the University of Immaculate Conception, Davao City. I currently work in Website Management and Digital Marketing, where I leverage my skills in web development, WordPress, SEO, and content management to help businesses build and strengthen their online presence.",
+    "I'm Shawn, a BS Information Technology graduate from the University of Immaculate Conception, Davao City. I currently work in Website Management and Digital Marketing, where I leverage my skills in web development, WordPress, SEO, and content management to help businesses build and strengthen their online presence.",
   "One of my key projects is Nourish360, a web-based capstone project designed to digitalize the Nutrition Care Process. Through this project, I gained hands-on experience in front-end development, UI/UX design, project collaboration, and developing technology-driven solutions for real-world healthcare challenges.",
   "I'm passionate about continuous learning and enjoy expanding my knowledge in software development, web technologies, and digital solutions. I'm currently seeking opportunities in Software Development, Front-End Development, Website Management, SEO, and Digital Marketing, where I can contribute, grow professionally, and create meaningful impact.",
   ],
